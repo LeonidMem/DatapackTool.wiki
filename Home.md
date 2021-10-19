@@ -13,7 +13,7 @@ After this check, if DatapackTool is installed successfully, by writing command 
 
 Before the project building, you must configure it. To do this, use command `dtool config set <project_id> <absolute_source_code_path> <absolute_out_code_path>`. If you have spaces in the path, just wrap it in the quotes like `"C:\Test Path\My Datapack"`.
 
-And you must know that DatapackTool may work incorrectly if you will set not the root folder of the datapack as a source code path.
+And you must know that **DatapackTool may work incorrectly if you will set not the root folder of the datapack as a source code path**.
 
 ## Building
 
