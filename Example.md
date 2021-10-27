@@ -86,6 +86,26 @@ scoreboard players add *timer example.timer 1
 }
 ```
 
+## `data/minecraft/tags/functions/load.json`
+```json
+{"values":["example:load"]}
+```
+
+## `data/minecraft/tags/functions/tick.json`
+```json
+{"values":["tick"]}
+```
+
+## `pack.mcmeta`
+```json
+{
+   "pack": {
+      "pack_format": 7,
+      "description": "Example DTool datapack"
+   }
+}
+```
+
 ## `data/example/functions/load.mcfunction`
 ```
 tellraw @a {"text":"Thanks for installing! This datapack was made with DTool!","color":"green"}
