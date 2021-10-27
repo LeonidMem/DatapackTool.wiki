@@ -1,5 +1,3 @@
-Welcome to the DatapackTool wiki!
-
 ## Installation
 **!!!** `DatapackTool` is compatible only with Windows **!!!**
 
