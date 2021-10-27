@@ -121,7 +121,7 @@ item replace entity @s armor.legs with iron_leggings
 item replace entity @s armor.feet with iron_boots
 ```
 
-## `data/example/functions/example:tick32706188-219109377-145428424.mcfunction`
+## `data/example/functions/example/tick32706188-219109377-145428424.mcfunction`
 ```
 item replace entity @s armor.head with yellow_stained_glass
 item replace entity @s armor.chest with golden_chestplate
@@ -129,7 +129,7 @@ item replace entity @s armor.legs with golden_leggings
 item replace entity @s armor.feet with golden_boots
 ```
 
-## `data/example/functions/example:tick32706188-219109377159562945.mcfunction`
+## `data/example/functions/example/tick32706188-219109377159562945.mcfunction`
 ```
 attribute @s generic.movement_speed base set 1
 attribute @s generic.max_health base set 2
