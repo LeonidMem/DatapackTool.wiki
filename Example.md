@@ -99,13 +99,13 @@ scoreboard players add *timer example.timer 1
 execute if score *timer example.timer matches 40.. run function example:tick32706188
 ```
 
-## `data/example/functions/example:tick32706188.mcfunction`
+## `data/example/functions/example/tick32706188.mcfunction`
 ```
 scoreboard players set *timer example.timer 0
 execute as @e[tag=!example.checked] run function example:tick32706188-219109377
 ```
 
-## `data/example/functions/example:tick32706188-219109377.mcfunction`
+## `data/example/functions/example/tick32706188-219109377.mcfunction`
 ```
 say I am a new mob here!
 execute if entity @s[type=zombie] run function example:tick32706188-219109377-1630125102
@@ -113,7 +113,7 @@ execute if entity @s[type=skeleton] run function example:tick32706188-219109377-
 execute if entity @s[type=pig] run function example:tick32706188-219109377159562945
 ```
 
-## `data/example/functions/example:tick32706188-219109377-1630125102.mcfunction`
+## `data/example/functions/example/tick32706188-219109377-1630125102.mcfunction`
 ```
 item replace entity @s armor.head with white_stained_glass
 item replace entity @s armor.chest with iron_chestplate
