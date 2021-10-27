@@ -37,7 +37,7 @@ scoreboard objectives add example.timer dummy
 scoreboard players add *timer example.timer 1
 
 # Just common execute, but more readable and optimized
-#! execute if score *timer example.timer matches 40... { 
+#! execute if score *timer example.timer matches 40.. { 
 
     scoreboard players set *timer example.timer 0
 
@@ -96,7 +96,7 @@ scoreboard objectives add example.timer dummy
 ## `data/example/functions/tick.mcfunction`
 ```
 scoreboard players add *timer example.timer 1
-execute if score *timer example.timer >= 40 run function example:tick32706188
+execute if score *timer example.timer matches 40.. run function example:tick32706188
 ```
 
 ## `data/example/functions/example:tick32706188.mcfunction`
