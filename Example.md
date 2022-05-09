@@ -1,4 +1,5 @@
-# Source code
+# [Source code](https://github.com/LeonidMem/DatapackTool/tree/main/DatapackExample/source)
+
 ## `pack.mcmeta`
 ```json
 {
@@ -109,7 +110,7 @@ say \%3
 #! }
 ```
 
-# Compiled code
+# [Compiled code](https://github.com/LeonidMem/DatapackTool/tree/main/DatapackExample/out)
 ## `pack.mcmeta`
 ```json
 {
