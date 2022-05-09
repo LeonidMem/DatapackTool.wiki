@@ -3,8 +3,8 @@
 ```json
 {
    "pack": {
-      "pack_format": 7,
-      "description": "Example DTool datapack"
+      "pack_format": 9,
+      "description": "Example DTool datapack | v%version%"
    }
 }
 ```
