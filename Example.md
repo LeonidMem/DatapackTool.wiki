@@ -10,6 +10,11 @@
 }
 ```
 
+## `dtool/init.mcfunction`
+```
+#! globalset %version% 1.0.0
+```
+
 ## `data/example/functions/load.mcfunction`
 ```
 # Add this function to the "minecraft:load" functions' tag
