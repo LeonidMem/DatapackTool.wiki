@@ -50,6 +50,9 @@ scoreboard objectives add example.timer dummy
 
 ## `data/example/function/raw_function.mcfunction`
 ```
+# Ignore this file on compilation, so there won't be 'example:raw_function' in compiled datapack
+#$ ignore
+
 # The first argument is "Single"
 say %0
 
@@ -157,12 +160,7 @@ say %3
 ```
 
 ## `data/example/functions/raw_function.mcfunction`
-```
-say %0
-say %1
-say %2
-say \%3
-```
+Doesn't exist because it has parameter `#$ ignore`.
 
 ## `data/example/functions/tick.mcfunction`
 ```
