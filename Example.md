@@ -144,11 +144,11 @@ tellraw @a {"text":"Thanks for installing! This datapack was made with DTool!","
 tellraw @a {"text":"Current version: 1.0.0","color":"green"}
 say %unset_variable%
 scoreboard objectives add example.timer dummy
-function example:load342665618
+function example:load-1709482948
 give @a netherite_sword{display:{Name:'{"text":"Steel Sword","color":"red"}'},Enchantments:[{id:"sharpness",lvl:10}]}
 ```
 
-## `data/example/functions/load342665618.mcfunction`
+## `data/example/functions/load-1709482948.mcfunction`
 ```
 say Single
 say word
